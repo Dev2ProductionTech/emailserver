@@ -1,0 +1,23 @@
+{
+  "name": "dev2production-email-server",
+  "version": "1.0.0",
+  "description": "Email server for Dev2Production.Tech using Zoho SMTP",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["email", "smtp", "zoho", "nodejs", "express"],
+  "author": "Dev2Production.Tech",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express-rate-limit": "^7.1.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
